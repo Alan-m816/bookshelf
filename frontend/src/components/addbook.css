@@ -1,0 +1,55 @@
+.addbook-form {
+    max-width: 500px;
+    margin: 50px auto;
+    padding: 25px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .addbook-title {
+    text-align: center;
+    font-size: 24px;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 10px;
+  }
+  
+  .addbook-input,
+  .addbook-textarea {
+    padding: 12px;
+    font-size: 16px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    outline: none;
+    transition: border-color 0.3s ease;
+  }
+  
+  .addbook-input:focus,
+  .addbook-textarea:focus {
+    border-color: #007bff;
+  }
+  
+  .addbook-textarea {
+    resize: vertical;
+    min-height: 100px;
+  }
+  
+  .addbook-btn {
+    padding: 12px;
+    font-size: 16px;
+    background: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+  }
+  
+  .addbook-btn:hover {
+    background: #0056b3;
+  }
+  

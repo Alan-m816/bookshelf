@@ -1,0 +1,57 @@
+/* navbar.css */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 30px;
+    background-color: #007bff;
+    color: #fff;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  }
+  
+  .navbar a {
+    color: #fff;
+    text-decoration: none;
+    margin-right: 20px;
+    font-weight: 500;
+    transition: color 0.2s, transform 0.2s;
+  }
+  
+  .navbar a:hover {
+    color: #ffd700;
+    transform: scale(1.05);
+  }
+  
+  .navbar > a:first-child {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-right: 30px;
+  }
+  
+  .navbar div {
+    display: flex;
+    align-items: center;
+  }
+  
+  .navbar div a {
+    margin-right: 15px;
+  }
+  
+  .navbar div button {
+    background: #ff4d6d;
+    border: none;
+    color: #fff;
+    padding: 6px 16px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: background 0.2s, transform 0.2s;
+  }
+  
+  .navbar div button:hover {
+    background: #e63950;
+    transform: scale(1.05);
+  }
+  
